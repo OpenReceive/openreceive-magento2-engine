@@ -1,0 +1,25 @@
+{
+  "name": "openreceive/magento2-engine",
+  "description": "The OpenReceive PHP engine, prefixed for Magento: Bitcoin Lightning payments with your own wallet. Optional USDT, USDC, SOL and ETH swaps settle as BTC over Lightning.",
+  "type": "library",
+  "license": "MIT",
+  "homepage": "https://openreceive.org/integrations/magento",
+  "support": {
+    "issues": "https://github.com/OpenReceive/openreceive/issues",
+    "source": "https://github.com/OpenReceive/openreceive",
+    "docs": "https://openreceive.org/guides/quickstart-magento"
+  },
+  "require": {
+    "php": "^8.2",
+    "ext-gmp": "*",
+    "ext-json": "*",
+    "ext-mbstring": "*",
+    "ext-pdo": "*",
+    "ext-sodium": "*"
+  },
+  "autoload": {
+    "files": [
+      "autoload.php"
+    ]
+  }
+}

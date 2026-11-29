@@ -1,0 +1,16 @@
+<?php
+
+// License: MIT (openreceive/openreceive, bundled by OpenReceive; see its LICENSE file).
+
+declare(strict_types=1);
+
+namespace OpenReceive\Magento\Vendor\OpenReceive;
+
+/**
+ * The engine version, written by `release:prepare` from the root package.json.
+ * composer.json carries no version field: Packagist versions from tags.
+ */
+final class Version
+{
+    public const VERSION = '0.6.3';
+}

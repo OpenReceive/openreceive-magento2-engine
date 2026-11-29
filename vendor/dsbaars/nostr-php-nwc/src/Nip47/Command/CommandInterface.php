@@ -1,0 +1,42 @@
+<?php
+
+// License: MIT (dsbaars/nostr-php-nwc, bundled by OpenReceive; see its LICENSE file).
+
+declare(strict_types=1);
+
+namespace OpenReceive\Magento\Vendor\dsbaars\nostr\Nip47\Command;
+
+/**
+ * Interface for all NWC commands.
+ */
+interface CommandInterface
+{
+    /**
+     * Get the command method name.
+     *
+     * @return string
+     */
+    public function getMethod(): string;
+
+    /**
+     * Get the command parameters.
+     *
+     * @return array
+     */
+    public function getParams(): array;
+
+    /**
+     * Convert command to array representation for JSON-RPC.
+     *
+     * @return array
+     */
+    public function toArray(): array;
+
+    /**
+     * Validate command parameters.
+     *
+     * @return bool
+     * @throws \OpenReceive\Magento\Vendor\dsbaars\nostr\Nip47\Exception\CommandException
+     */
+    public function validate(): bool;
+}
