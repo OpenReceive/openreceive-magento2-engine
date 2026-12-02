@@ -278,6 +278,17 @@ final class Service
         $response = $this->callNwc(fn (): array => $this->nwcClient->makeInvoice($request));
         try {
             $wallet = Requests::normalizeMakeInvoiceResponse($response);
+            // The order is bound to this invoice's payment hash, so an invoice for
+            // any other amount would settle the order at that amount. Lightning
+            // amounts here are whole sats, so an honest wallet mints exactly this.
+            if ($wallet['amount_msats'] !== $request['amount_msats']) {
+                $this->logger?->error(sprintf(
+                    'checkout.invoice_amount.rejected: The wallet returned an invoice for %d msats when %d were requested; the checkout was refused and no payer instructions were exposed.',
+                    $wallet['amount_msats'],
+                    $request['amount_msats']
+                ));
+                throw new WalletContractError('Error with the backing NWC wallet: it returned an invoice for a different amount.');
+            }
             $createdAt = $wallet['created_at'] ?? ($this->clock)();
             // The ledger row stores the wallet's OWN expires_at, so reuse
             // buffering, reconciliation and the expiry+grace close rule stay
@@ -320,7 +331,7 @@ final class Service
 
     /**
      * @param array<string, mixed> $request
-     * @return array{transactions: list<array<string, mixed>>, skipped_rows?: int}
+     * @return array{transactions: list<array<string, mixed>>, skipped_rows?: int, skipped_payment_hashes?: list<string>}
      */
     public function reconciliationPage(array $request): array
     {
@@ -377,7 +388,7 @@ final class Service
         $asset = $this->parsePayInAsset($input['pay_in_asset'] ?? null);
         [$amountMsats] = $this->validatingInput(fn (): array => $this->resolveAmount($this->requiredKey($input, 'amount')));
         $provider = $this->selectProvider($asset);
-        $quote = Records::asArray($provider->quote($asset, $amountMsats));
+        $quote = Records::asArray($this->throughProvider(static fn (): mixed => $provider->quote($asset, $amountMsats)));
         return Records::compact([
             'provider' => $quote['provider'] ?? $provider->name(),
             'pay_asset' => $this->requiredKey($quote, 'pay_asset'),

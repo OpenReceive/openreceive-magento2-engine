@@ -6,7 +6,7 @@
 
 namespace OpenReceive\Magento\Vendor\Composer\Autoload;
 
-class ComposerStaticInitc126754ab6c4683786b1bcecd8e50782
+class ComposerStaticInitf7597c32995a52c146bc2420a764b191
 {
     public static $files = array (
         '03cbb9aa270a7da6706a9867a219fc6f' => __DIR__ . '/..' . '/symfony/deprecation-contracts/function.php',
@@ -510,6 +510,7 @@ class ComposerStaticInitc126754ab6c4683786b1bcecd8e50782
         'OpenReceive\\Magento\\Vendor\\OpenReceive\\Nwc\\Transport\\NotificationListener' => __DIR__ . '/..' . '/openreceive/openreceive/src/Nwc/Transport/NotificationListener.php',
         'OpenReceive\\Magento\\Vendor\\OpenReceive\\Nwc\\Transport\\RelayConnector' => __DIR__ . '/..' . '/openreceive/openreceive/src/Nwc/Transport/RelayConnector.php',
         'OpenReceive\\Magento\\Vendor\\OpenReceive\\Nwc\\Transport\\RelayRpcClient' => __DIR__ . '/..' . '/openreceive/openreceive/src/Nwc/Transport/RelayRpcClient.php',
+        'OpenReceive\\Magento\\Vendor\\OpenReceive\\Nwc\\Transport\\WalletEvent' => __DIR__ . '/..' . '/openreceive/openreceive/src/Nwc/Transport/WalletEvent.php',
         'OpenReceive\\Magento\\Vendor\\OpenReceive\\Nwc\\Transport\\WholeFrameStream' => __DIR__ . '/..' . '/openreceive/openreceive/src/Nwc/Transport/WholeFrameStream.php',
         'OpenReceive\\Magento\\Vendor\\OpenReceive\\Nwc\\Uri' => __DIR__ . '/..' . '/openreceive/openreceive/src/Nwc/Uri.php',
         'OpenReceive\\Magento\\Vendor\\OpenReceive\\Nwc\\WalletUnavailableError' => __DIR__ . '/..' . '/openreceive/openreceive/src/Nwc/WalletUnavailableError.php',
@@ -525,6 +526,7 @@ class ComposerStaticInitc126754ab6c4683786b1bcecd8e50782
         'OpenReceive\\Magento\\Vendor\\OpenReceive\\Server\\AuthorizeContext' => __DIR__ . '/..' . '/openreceive/openreceive/src/Server/AuthorizeContext.php',
         'OpenReceive\\Magento\\Vendor\\OpenReceive\\Server\\ClientIp' => __DIR__ . '/..' . '/openreceive/openreceive/src/Server/ClientIp.php',
         'OpenReceive\\Magento\\Vendor\\OpenReceive\\Server\\Doctor' => __DIR__ . '/..' . '/openreceive/openreceive/src/Server/Doctor.php',
+        'OpenReceive\\Magento\\Vendor\\OpenReceive\\Server\\EagerPreflight' => __DIR__ . '/..' . '/openreceive/openreceive/src/Server/EagerPreflight.php',
         'OpenReceive\\Magento\\Vendor\\OpenReceive\\Server\\Engine' => __DIR__ . '/..' . '/openreceive/openreceive/src/Server/Engine.php',
         'OpenReceive\\Magento\\Vendor\\OpenReceive\\Server\\Errors\\ConflictError' => __DIR__ . '/..' . '/openreceive/openreceive/src/Server/Errors/ConflictError.php',
         'OpenReceive\\Magento\\Vendor\\OpenReceive\\Server\\Errors\\ForbiddenError' => __DIR__ . '/..' . '/openreceive/openreceive/src/Server/Errors/ForbiddenError.php',
@@ -832,9 +834,9 @@ class ComposerStaticInitc126754ab6c4683786b1bcecd8e50782
     public static function getInitializer(ClassLoader $loader)
     {
         return \Closure::bind(function () use ($loader) {
-            $loader->prefixLengthsPsr4 = ComposerStaticInitc126754ab6c4683786b1bcecd8e50782::$prefixLengthsPsr4;
-            $loader->prefixDirsPsr4 = ComposerStaticInitc126754ab6c4683786b1bcecd8e50782::$prefixDirsPsr4;
-            $loader->classMap = ComposerStaticInitc126754ab6c4683786b1bcecd8e50782::$classMap;
+            $loader->prefixLengthsPsr4 = ComposerStaticInitf7597c32995a52c146bc2420a764b191::$prefixLengthsPsr4;
+            $loader->prefixDirsPsr4 = ComposerStaticInitf7597c32995a52c146bc2420a764b191::$prefixDirsPsr4;
+            $loader->classMap = ComposerStaticInitf7597c32995a52c146bc2420a764b191::$classMap;
 
         }, null, ClassLoader::class);
     }

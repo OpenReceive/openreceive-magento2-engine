@@ -60,9 +60,10 @@ final class NostrPhpNwcReceiveClient implements ReceiveNwcClient
     }
 
     /**
-     * The kind 13194 info event (methods, notifications, encryption), falling
-     * back to a get_info command when the relay has none. Read once; the
-     * result also decides the encryption mode every later request uses.
+     * This connection's get_info methods, with the encryption and
+     * notifications of the service-wide kind 13194 info event when the relay
+     * has one. Read once; the result also decides the encryption mode every
+     * later request uses.
      */
     public function preflight(): array
     {
@@ -83,7 +84,10 @@ final class NostrPhpNwcReceiveClient implements ReceiveNwcClient
 
     public function subscribeNotifications(callable $handler, ?callable $onIdle = null): void
     {
-        $this->listener ??= new NotificationListener($this->connection);
+        // The listener reads only the notification kind of the negotiated
+        // encryption, so the encryption is settled first (cached after once).
+        $this->preflight();
+        $this->listener ??= new NotificationListener($this->connection, encryption: $this->rpc->encryption());
         $this->listener->listen($handler, $onIdle);
     }
 
