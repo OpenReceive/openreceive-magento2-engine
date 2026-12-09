@@ -6,7 +6,7 @@
     'name' => 'openreceive/magento2-module',
     'pretty_version' => 'dev-master',
     'version' => 'dev-master',
-    'reference' => 'c3a95e2da30d6b25c8f50cbe74c1a17bffde0fa4',
+    'reference' => '5543b722755c3210ad5590fac695afc77a915e11',
     'type' => 'magento2-module',
     'install_path' => __DIR__ . '/../',
     'aliases' => 
@@ -126,9 +126,9 @@
     ),
     'openreceive/openreceive' => 
     array (
-      'pretty_version' => '0.6.8',
-      'version' => '0.6.8.0',
-      'reference' => '34add29baa803d15fae4bdd526a4b42ce1bd8940',
+      'pretty_version' => '0.6.9',
+      'version' => '0.6.9.0',
+      'reference' => 'd8fa10b94bbf65cd0bcaa163dabbfb4a9a1ede7f',
       'type' => 'library',
       'install_path' => __DIR__ . '/../openreceive/openreceive',
       'aliases' => 
