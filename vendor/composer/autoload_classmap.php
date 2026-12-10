@@ -391,6 +391,7 @@ return array(
     'OpenReceive\\Magento\\Vendor\\OpenReceive\\Server\\RequestHandler' => $vendorDir . '/openreceive/openreceive/src/Server/RequestHandler.php',
     'OpenReceive\\Magento\\Vendor\\OpenReceive\\Server\\Service' => $vendorDir . '/openreceive/openreceive/src/Server/Service.php',
     'OpenReceive\\Magento\\Vendor\\OpenReceive\\Settlement\\Settlement' => $vendorDir . '/openreceive/openreceive/src/Settlement/Settlement.php',
+    'OpenReceive\\Magento\\Vendor\\OpenReceive\\Storage\\AbsenceClosureRepair' => $vendorDir . '/openreceive/openreceive/src/Storage/AbsenceClosureRepair.php',
     'OpenReceive\\Magento\\Vendor\\OpenReceive\\Storage\\DatabaseConnection' => $vendorDir . '/openreceive/openreceive/src/Storage/DatabaseConnection.php',
     'OpenReceive\\Magento\\Vendor\\OpenReceive\\Storage\\MetaStore' => $vendorDir . '/openreceive/openreceive/src/Storage/MetaStore.php',
     'OpenReceive\\Magento\\Vendor\\OpenReceive\\Storage\\PaymentRecord' => $vendorDir . '/openreceive/openreceive/src/Storage/PaymentRecord.php',
