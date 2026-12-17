@@ -6,7 +6,7 @@
     'name' => 'openreceive/magento2-module',
     'pretty_version' => 'dev-master',
     'version' => 'dev-master',
-    'reference' => '0d12032b33514c5b7897496394f0736d9c9966cf',
+    'reference' => '84aa2e663bdd8e7995a339a49ebe9cc440a4cd2a',
     'type' => 'magento2-module',
     'install_path' => __DIR__ . '/../',
     'aliases' => 
@@ -78,9 +78,9 @@
     ),
     'guzzlehttp/guzzle' => 
     array (
-      'pretty_version' => '7.17.0',
-      'version' => '7.17.0.0',
-      'reference' => 'f61ba5ea0a55032a55ddbb72cab7d307c1043654',
+      'pretty_version' => '7.19.1',
+      'version' => '7.19.1.0',
+      'reference' => 'b63861354193ae6b39c8fba17338076742d3d38e',
       'type' => 'library',
       'install_path' => __DIR__ . '/../guzzlehttp/guzzle',
       'aliases' => 
@@ -102,9 +102,9 @@
     ),
     'guzzlehttp/psr7' => 
     array (
-      'pretty_version' => '2.13.6',
-      'version' => '2.13.6.0',
-      'reference' => '2bd3dccf56e99cdacf74b1ad5e06a08a5a7739f2',
+      'pretty_version' => '2.13.8',
+      'version' => '2.13.8.0',
+      'reference' => '18359f9bc85cd6827f5dc59fc820499fc2ddd9f3',
       'type' => 'library',
       'install_path' => __DIR__ . '/../guzzlehttp/psr7',
       'aliases' => 
@@ -126,9 +126,9 @@
     ),
     'openreceive/openreceive' => 
     array (
-      'pretty_version' => '0.6.11',
-      'version' => '0.6.11.0',
-      'reference' => '28d5d8f381df41bf0cef13576fdeb25963769cf5',
+      'pretty_version' => '0.6.12',
+      'version' => '0.6.12.0',
+      'reference' => 'b80e4539f06a835a266d3f8fd708c14ee6447f95',
       'type' => 'library',
       'install_path' => __DIR__ . '/../openreceive/openreceive',
       'aliases' => 
