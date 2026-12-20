@@ -348,6 +348,7 @@ return array(
     'OpenReceive\\Magento\\Vendor\\OpenReceive\\Nwc\\Transport\\NotificationListener' => $vendorDir . '/openreceive/openreceive/src/Nwc/Transport/NotificationListener.php',
     'OpenReceive\\Magento\\Vendor\\OpenReceive\\Nwc\\Transport\\RelayConnector' => $vendorDir . '/openreceive/openreceive/src/Nwc/Transport/RelayConnector.php',
     'OpenReceive\\Magento\\Vendor\\OpenReceive\\Nwc\\Transport\\RelayRpcClient' => $vendorDir . '/openreceive/openreceive/src/Nwc/Transport/RelayRpcClient.php',
+    'OpenReceive\\Magento\\Vendor\\OpenReceive\\Nwc\\Transport\\SocketHandler' => $vendorDir . '/openreceive/openreceive/src/Nwc/Transport/SocketHandler.php',
     'OpenReceive\\Magento\\Vendor\\OpenReceive\\Nwc\\Transport\\WalletEvent' => $vendorDir . '/openreceive/openreceive/src/Nwc/Transport/WalletEvent.php',
     'OpenReceive\\Magento\\Vendor\\OpenReceive\\Nwc\\Transport\\WholeFrameStream' => $vendorDir . '/openreceive/openreceive/src/Nwc/Transport/WholeFrameStream.php',
     'OpenReceive\\Magento\\Vendor\\OpenReceive\\Nwc\\Uri' => $vendorDir . '/openreceive/openreceive/src/Nwc/Uri.php',

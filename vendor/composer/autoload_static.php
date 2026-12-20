@@ -6,7 +6,7 @@
 
 namespace OpenReceive\Magento\Vendor\Composer\Autoload;
 
-class ComposerStaticInit6bdbed7d1e421b7dd97a64f7083d05ac
+class ComposerStaticInit6cebe0738f8357d68ae353c79ca76685
 {
     public static $files = array (
         '03cbb9aa270a7da6706a9867a219fc6f' => __DIR__ . '/..' . '/symfony/deprecation-contracts/function.php',
@@ -510,6 +510,7 @@ class ComposerStaticInit6bdbed7d1e421b7dd97a64f7083d05ac
         'OpenReceive\\Magento\\Vendor\\OpenReceive\\Nwc\\Transport\\NotificationListener' => __DIR__ . '/..' . '/openreceive/openreceive/src/Nwc/Transport/NotificationListener.php',
         'OpenReceive\\Magento\\Vendor\\OpenReceive\\Nwc\\Transport\\RelayConnector' => __DIR__ . '/..' . '/openreceive/openreceive/src/Nwc/Transport/RelayConnector.php',
         'OpenReceive\\Magento\\Vendor\\OpenReceive\\Nwc\\Transport\\RelayRpcClient' => __DIR__ . '/..' . '/openreceive/openreceive/src/Nwc/Transport/RelayRpcClient.php',
+        'OpenReceive\\Magento\\Vendor\\OpenReceive\\Nwc\\Transport\\SocketHandler' => __DIR__ . '/..' . '/openreceive/openreceive/src/Nwc/Transport/SocketHandler.php',
         'OpenReceive\\Magento\\Vendor\\OpenReceive\\Nwc\\Transport\\WalletEvent' => __DIR__ . '/..' . '/openreceive/openreceive/src/Nwc/Transport/WalletEvent.php',
         'OpenReceive\\Magento\\Vendor\\OpenReceive\\Nwc\\Transport\\WholeFrameStream' => __DIR__ . '/..' . '/openreceive/openreceive/src/Nwc/Transport/WholeFrameStream.php',
         'OpenReceive\\Magento\\Vendor\\OpenReceive\\Nwc\\Uri' => __DIR__ . '/..' . '/openreceive/openreceive/src/Nwc/Uri.php',
@@ -835,9 +836,9 @@ class ComposerStaticInit6bdbed7d1e421b7dd97a64f7083d05ac
     public static function getInitializer(ClassLoader $loader)
     {
         return \Closure::bind(function () use ($loader) {
-            $loader->prefixLengthsPsr4 = ComposerStaticInit6bdbed7d1e421b7dd97a64f7083d05ac::$prefixLengthsPsr4;
-            $loader->prefixDirsPsr4 = ComposerStaticInit6bdbed7d1e421b7dd97a64f7083d05ac::$prefixDirsPsr4;
-            $loader->classMap = ComposerStaticInit6bdbed7d1e421b7dd97a64f7083d05ac::$classMap;
+            $loader->prefixLengthsPsr4 = ComposerStaticInit6cebe0738f8357d68ae353c79ca76685::$prefixLengthsPsr4;
+            $loader->prefixDirsPsr4 = ComposerStaticInit6cebe0738f8357d68ae353c79ca76685::$prefixDirsPsr4;
+            $loader->classMap = ComposerStaticInit6cebe0738f8357d68ae353c79ca76685::$classMap;
 
         }, null, ClassLoader::class);
     }
