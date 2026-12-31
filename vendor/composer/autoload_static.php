@@ -6,7 +6,7 @@
 
 namespace OpenReceive\Magento\Vendor\Composer\Autoload;
 
-class ComposerStaticInit719f0938e6b31c4027537560af84e549
+class ComposerStaticInit4dd940fcff66b7b9e8e043e1f178b47b
 {
     public static $files = array (
         '03cbb9aa270a7da6706a9867a219fc6f' => __DIR__ . '/..' . '/symfony/deprecation-contracts/function.php',
@@ -552,6 +552,7 @@ class ComposerStaticInit719f0938e6b31c4027537560af84e549
         'OpenReceive\\Magento\\Vendor\\OpenReceive\\Server\\ReconcileScan' => __DIR__ . '/..' . '/openreceive/openreceive/src/Server/ReconcileScan.php',
         'OpenReceive\\Magento\\Vendor\\OpenReceive\\Server\\Reconciler' => __DIR__ . '/..' . '/openreceive/openreceive/src/Server/Reconciler.php',
         'OpenReceive\\Magento\\Vendor\\OpenReceive\\Server\\RequestHandler' => __DIR__ . '/..' . '/openreceive/openreceive/src/Server/RequestHandler.php',
+        'OpenReceive\\Magento\\Vendor\\OpenReceive\\Server\\ReturnAttempts' => __DIR__ . '/..' . '/openreceive/openreceive/src/Server/ReturnAttempts.php',
         'OpenReceive\\Magento\\Vendor\\OpenReceive\\Server\\Service' => __DIR__ . '/..' . '/openreceive/openreceive/src/Server/Service.php',
         'OpenReceive\\Magento\\Vendor\\OpenReceive\\Settlement\\Settlement' => __DIR__ . '/..' . '/openreceive/openreceive/src/Settlement/Settlement.php',
         'OpenReceive\\Magento\\Vendor\\OpenReceive\\Storage\\AbsenceClosureRepair' => __DIR__ . '/..' . '/openreceive/openreceive/src/Storage/AbsenceClosureRepair.php',
@@ -836,9 +837,9 @@ class ComposerStaticInit719f0938e6b31c4027537560af84e549
     public static function getInitializer(ClassLoader $loader)
     {
         return \Closure::bind(function () use ($loader) {
-            $loader->prefixLengthsPsr4 = ComposerStaticInit719f0938e6b31c4027537560af84e549::$prefixLengthsPsr4;
-            $loader->prefixDirsPsr4 = ComposerStaticInit719f0938e6b31c4027537560af84e549::$prefixDirsPsr4;
-            $loader->classMap = ComposerStaticInit719f0938e6b31c4027537560af84e549::$classMap;
+            $loader->prefixLengthsPsr4 = ComposerStaticInit4dd940fcff66b7b9e8e043e1f178b47b::$prefixLengthsPsr4;
+            $loader->prefixDirsPsr4 = ComposerStaticInit4dd940fcff66b7b9e8e043e1f178b47b::$prefixDirsPsr4;
+            $loader->classMap = ComposerStaticInit4dd940fcff66b7b9e8e043e1f178b47b::$classMap;
 
         }, null, ClassLoader::class);
     }
